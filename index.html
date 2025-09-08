@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StoryboardForge</title>
+    <meta name="description" content="Professional storyboarding tool."/>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" type="text/css" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <div class="header-left">
+        <h1 id="appTitle" class="clickable-title">StoryboardForge</h1>
+      </div>
+      <div class="header-center">
+        <span id="productionTitle"></span>
+      </div>
+      <div class="header-right">
+        <button id="storageReportBtn" class="header-btn storage-btn" title="Storage Report (Ctrl+Shift+S)" style="display: none;">
+          <img src="images/settings.svg" alt="Storage"> Storage
+        </button>
+        <button id="exportBtn" class="header-btn" title="Export Production" style="display: none;">
+          <img src="images/download.svg" alt="Export"> Export Production
+        </button>
+        <button id="exportKeyframesBtn" class="header-btn" title="Export Keyframes" style="display: none;">
+          <img src="images/images.svg" alt="Export Keyframes"> Export Keyframes
+        </button>
+        <div class="timeline-mode-toggle" id="headerModeToggle" style="display: none;">
+          <button id="editModeBtn" class="timeline-mode-btn active" title="Edit Mode">
+            <img src="images/edit.svg" alt="Edit">
+            <span>Edit</span>
+          </button>
+          <button id="previewModeBtn" class="timeline-mode-btn" title="Preview Mode">
+            <img src="images/play.svg" alt="Preview">
+            <span>Preview</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="mainContent">
+      <!-- Dynamic content will be loaded here -->
+    </main>
+
+    <footer id="timelineFooter" style="display: none;">
+      <div class="timeline-controls">
+        <div class="timeline-left">
+          <button id="gotoProductionStartBtn" class="timeline-btn" title="Go to Production Start">
+            <img src="images/skip-back.svg" alt="Go to Production Start">
+          </button>
+          <button id="gotoSceneStartBtn" class="timeline-btn" title="Go to Scene Start">
+            <img src="images/rewind.svg" alt="Go to Scene Start">
+          </button>
+          <button id="playPauseBtn" class="timeline-btn" title="Play/Pause">
+            <img src="images/play.svg" alt="Play">
+          </button>
+          <button id="gotoSceneEndBtn" class="timeline-btn" title="Go to Scene End">
+            <img src="images/fast-forward.svg" alt="Go to Scene End">
+          </button>
+          <button id="gotoProductionEndBtn" class="timeline-btn" title="Go to Production End">
+            <img src="images/skip-forward.svg" alt="End">
+          </button>
+        </div>
+        <div class="timeline-center">
+          <div class="timeline-time">
+            <span id="currentTime">00:00.00</span>/<span id="totalDuration">00:00.00</span>
+          </div>
+        </div>
+        <div class="timeline-zoom">
+          <button id="fullscreenBtn" class="timeline-btn" title="Fullscreen Preview">
+            <img src="images/maximize.svg" alt="Fullscreen">
+          </button>
+          <button id="zoomOutBtn" class="timeline-btn">
+            <img src="images/zoom-out.svg" alt="Zoom Out">
+          </button>
+          <button id="zoomInBtn" class="timeline-btn">
+            <img src="images/zoom-in.svg" alt="Zoom In">
+          </button>
+        </div>
+      </div>
+      <div class="timeline-container">
+        <canvas id="timelineCanvas" width="1200" height="90"></canvas>
+      </div>
+    </footer>
+
+    <!-- Modal for creating/editing items -->
+    <div id="modal" class="modal" style="display: none;">
+      <div class="modal-content">
+        <span class="close">&times;</span>
+        <div id="modalBody">
+          <!-- Dynamic modal content -->
+        </div>
+      </div>
+    </div>
+
+    <!-- Hidden file input for import -->
+    <input type="file" id="fileInput" accept=".json" style="display: none;">
+
+    <!-- Hidden file input for image upload -->
+    <input type="file" id="imageInput" accept="image/*" style="display: none;">
+
+    <!-- Fullscreen preview container -->
+    <div id="fullscreenPreview" class="fullscreen-preview" style="display: none;">
+      <div class="fullscreen-content">
+        <div class="fullscreen-image-container">
+          <img id="fullscreenImage" src="" alt="Preview">
+        </div>
+        <div id="fullscreenControls" class="fullscreen-controls">
+          <div class="fullscreen-buttons">
+            <button id="fullscreenGotoStart" class="fullscreen-btn" title="Go to Production Start">
+              <img src="images/skip-back.svg" alt="Go to Production Start">
+            </button>
+            <button id="fullscreenGotoSceneStart" class="fullscreen-btn" title="Go to Scene Start">
+              <img src="images/rewind.svg" alt="Go to Scene Start">
+            </button>
+            <button id="fullscreenPlayPause" class="fullscreen-btn" title="Play/Pause">
+              <img src="images/play.svg" alt="Play">
+            </button>
+            <button id="fullscreenGotoSceneEnd" class="fullscreen-btn" title="Go to Scene End">
+              <img src="images/fast-forward.svg" alt="Go to Scene End">
+            </button>
+            <button id="fullscreenGotoEnd" class="fullscreen-btn" title="Go to Production End">
+              <img src="images/skip-forward.svg" alt="End">
+            </button>
+            <button id="fullscreenExitBtn" class="fullscreen-btn" title="Exit Fullscreen">
+              <img src="images/minimize.svg" alt="Exit Fullscreen">
+            </button>
+          </div>
+          <div class="fullscreen-progress">
+            <div class="fullscreen-progress-bar">
+              <div id="fullscreenProgressFill" class="fullscreen-progress-fill"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="data.js"></script>
+    <script src="storage.js"></script>
+    <script src="canvas.js"></script>
+    <script src="timeline.js"></script>
+    <script src="image-editor.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
