@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="24"
+   height="24"
+   viewBox="0 0 24 24"
+   fill="none"
+   stroke="currentColor"
+   stroke-width="2"
+   stroke-linecap="round"
+   stroke-linejoin="round"
+   class="feather feather-image"
+   version="1.1"
+   id="svg8"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <defs
+     id="defs12" />
+  <rect
+     x="1.5796235"
+     y="10.44691"
+     width="13.339223"
+     height="12.067113"
+     rx="1.4821359"
+     ry="1.3407904"
+     id="rect2"
+     style="fill:none;stroke-width:2;stroke-dasharray:none" />
+  <path
+     id="rect2-3-6"
+     style="stroke-width:2;stroke-dasharray:none"
+     d="m 16.147407,19.016267 h 0.90625 c 0.821102,0 1.482422,-0.597046 1.482422,-1.339843 V 8.2916583 c 0,-0.7427971 -0.66132,-1.3417969 -1.482422,-1.3417969 H 6.6786547 c -0.8211025,0 -1.4824219,0.5989998 -1.4824219,1.3417969 v 0.96875" />
+  <path
+     id="rect2-3-6-5"
+     style="stroke-width:2;stroke-dasharray:none"
+     d="m 19.764639,15.518511 h 0.90625 c 0.821102,0 1.482422,-0.597046 1.482422,-1.339843 V 4.7939028 c 0,-0.7427971 -0.66132,-1.3417969 -1.482422,-1.3417969 H 10.295888 c -0.8211025,0 -1.4824219,0.5989998 -1.4824219,1.3417969 v 0.96875" />
+  <ellipse
+     cx="5.6018205"
+     cy="14.790657"
+     id="circle4"
+     rx="0.52861118"
+     ry="0.56166625"
+     style="stroke-width:2;stroke-dasharray:none" />
+  <polyline
+     points="21 15 16 10 5 21"
+     id="polyline6"
+     transform="matrix(0.69902843,0,0,0.62592111,0.04110095,9.4130605)"
+     style="stroke-width:3.02359;stroke-dasharray:none" />
+</svg>
